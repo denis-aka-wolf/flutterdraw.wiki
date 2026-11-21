@@ -1,15 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><h1><span>Features</span></h1><p><span>FlutterDraw is an interactive digital whiteboard built with Flutter. It provides a canvas for sketching, arranging visual elements, and organizing ideas.</span></p><p><span>This page describes the features currently implemented and the capabilities planned for future releases.</span></p><h2><span>1. Canvas</span></h2><p><span>The canvas is the main workspace in FlutterDraw.</span></p><p><span>Current capabilities:</span></p><ul><li><p><span>Interactive drawing surface.</span></p></li><li><p><span>Canvas panning.</span></p></li><li><p><span>Zooming around the mouse pointer.</span></p></li><li><p><span>Adaptive canvas grid.</span></p></li><li><p><span>Support for multiple visual elements on the same canvas.</span></p></li></ul><h3><span>Navigation</span></h3>
-Action | Control
--- | --
-Pan canvas | Hold Space and drag
-Alternative pan | Middle mouse button and drag
-Zoom | Mouse wheel
-
-<p><span>On macOS, use </span><code><span>Cmd</span></code><span> where the shortcut supports it. On Windows and Linux, use </span><code><span>Ctrl</span></code><span>.</span></p><h2><span>5. Planned Features</span></h2><p><span>The following capabilities are part of the development roadmap but are not yet available in the current implementation.</span></p><ul><li><p><strong><span>Text elements</span></strong><span> — add and edit text directly on the canvas.</span></p></li><li><p><strong><span>Image support</span></strong><span> — insert and arrange images.</span></p></li><li><p><strong><span>Document persistence</span></strong><span> — save and load boards.</span></p></li><li><p><strong><span>Undo and Redo</span></strong><span> — reverse and restore editing operations.</span></p></li><li><p><strong><span>Excalidraw import and export</span></strong><span> — exchange drawings using the Excalidraw file format.</span></p></li></ul><p><span>These features will be documented here as they become available.</span></p><h2><span>6. Platform Support</span></h2><p><span>FlutterDraw is designed as a cross-platform application using Flutter.</span></p><p><span>Target platforms:</span></p><ul><li><p><span>Windows</span></p></li><li><p><span>macOS</span></p></li><li><p><span>Linux</span></p></li><li><p><span>Web</span></p></li><li><p><span>Android</span></p></li><li><p><span>iOS</span></p></li></ul><p><span>Platform availability and feature parity may vary during early development.</span></p><h2><span>7. Project Status</span></h2><p><span>FlutterDraw is under active development. Its current focus is building a reliable canvas foundation, improving drawing and selection workflows, and expanding the application's editing capabilities.</span></p><p><span>For installation instructions, see </span><a href="Getting-Started"><span>Getting Started</span></a><span>.</span></p><p><span>For technical details, see </span><a href="Architecture"><span>Architecture</span></a><span>.</span></p><p><span>To follow development progress or report a problem, visit the </span><a href="https://github.com/denis-aka-wolf/flutterdraw"><span>GitHub repository</span></a><span>.</span></p><!--EndFragment-->
-</body>
-</html># Features
+# Features
 
 FlutterDraw is an interactive digital whiteboard built with Flutter. It provides a canvas for sketching, arranging visual elements, and organizing ideas.
 
